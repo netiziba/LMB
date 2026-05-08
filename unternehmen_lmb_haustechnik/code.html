@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="de"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#8d90a0",
+                    "tertiary": "#81dc5a",
+                    "surface-container-low": "#0f1c2c",
+                    "inverse-on-surface": "#243141",
+                    "surface-tint": "#b4c5ff",
+                    "on-primary": "#002a78",
+                    "surface-bright": "#2d3a4a",
+                    "surface-container-highest": "#283646",
+                    "on-surface-variant": "#c3c6d7",
+                    "outline-variant": "#434655",
+                    "secondary-fixed": "#bfe8ff",
+                    "surface-container": "#132030",
+                    "inverse-primary": "#0053db",
+                    "tertiary-fixed": "#9cf973",
+                    "tertiary-container": "#2b7e00",
+                    "secondary-container": "#094f67",
+                    "on-tertiary-fixed": "#062100",
+                    "background": "#061423",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "on-secondary": "#003547",
+                    "on-primary-container": "#eeefff",
+                    "error": "#ffb4ab",
+                    "primary": "#b4c5ff",
+                    "surface": "#061423",
+                    "on-surface": "#d6e4f9",
+                    "primary-container": "#2563eb",
+                    "on-error": "#690005",
+                    "error-container": "#93000a",
+                    "secondary": "#96ceeb",
+                    "surface-container-high": "#1e2b3b",
+                    "on-primary-fixed": "#00174b",
+                    "primary-fixed": "#dbe1ff",
+                    "on-secondary-fixed": "#001f2b",
+                    "on-tertiary-container": "#ceffb2",
+                    "secondary-fixed-dim": "#96ceeb",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "on-tertiary-fixed-variant": "#195200",
+                    "surface-variant": "#283646",
+                    "surface-dim": "#061423",
+                    "on-tertiary": "#0f3900",
+                    "on-secondary-fixed-variant": "#044d65",
+                    "tertiary-fixed-dim": "#81dc5a",
+                    "on-error-container": "#ffdad6",
+                    "on-background": "#d6e4f9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "grid-gutter": "24px",
+                    "section-padding": "80px",
+                    "blueprint-increment": "40px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "label-caps": ["JetBrains Mono"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "stats-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "stats-lg": ["40px", {"lineHeight": "1.0", "fontWeight": "900"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #061423;
+            color: #d6e4f9;
+            overflow-x: hidden;
+        }
+        .grid-pattern {
+            background-image: linear-gradient(#ffffff05 1px, transparent 1px), linear-gradient(90deg, #ffffff05 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .blueprint-marker {
+            position: absolute;
+            font-family: 'JetBrains Mono';
+            font-size: 10px;
+            color: #434655;
+            text-transform: uppercase;
+        }
+        .hard-shadow {
+            box-shadow: 4px 4px 0px 0px #2563eb;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-grid-gutter h-20 border-b border-outline-variant/30 bg-background/95 backdrop-blur-md">
+<div class="font-headline-md text-headline-md font-bold tracking-tight text-primary dark:text-primary">
+            LMB Haustechnik
+        </div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-tertiary transition-all duration-300" href="#">Home</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-label-caps text-label-caps hover:text-tertiary transition-all duration-300" href="#">Unternehmen</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-tertiary transition-all duration-300" href="#">Leistungen</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-tertiary transition-all duration-300" href="#">Referenzen</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-tertiary transition-all duration-300" href="#">Kontakt</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-tertiary transition-all" data-icon="phone">phone</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-tertiary transition-all" data-icon="mail">mail</span>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[614px] flex flex-col justify-center px-grid-gutter bg-surface-container-lowest overflow-hidden">
+<div class="absolute inset-0 grid-pattern opacity-50"></div>
+<div class="max-w-container-max mx-auto w-full relative z-10">
+<nav class="flex items-center gap-2 mb-4">
+<span class="font-label-caps text-label-caps text-outline">Home</span>
+<span class="material-symbols-outlined text-[14px] text-outline" data-icon="chevron_right">chevron_right</span>
+<span class="font-label-caps text-label-caps text-primary">Unternehmen</span>
+</nav>
+<h1 class="font-headline-xl text-headline-xl text-on-surface max-w-2xl">
+                    Präzision im <span class="text-primary">Anlagenbau.</span>
+</h1>
+<div class="mt-8 flex items-center gap-4">
+<div class="h-px w-20 bg-primary"></div>
+<span class="font-label-caps text-label-caps text-primary">[ZUG, SWITZERLAND — SEIT 2018]</span>
+</div>
+</div>
+<!-- Decorative Blueprint Marker -->
+<div class="blueprint-marker bottom-10 right-10 flex flex-col items-end">
+<span>COORD: 47.1821° N, 8.4512° E</span>
+<span>REF: HQ-ADMIN-01</span>
+</div>
+</section>
+<!-- Two-Column Content -->
+<section class="py-section-padding px-grid-gutter max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-5 relative">
+<div class="absolute -top-4 -left-4 w-12 h-12 border-t-2 border-l-2 border-primary"></div>
+<div class="absolute -bottom-4 -right-4 w-12 h-12 border-b-2 border-r-2 border-primary"></div>
+<img alt="Unternehmen LMB Haustechnik" class="w-full aspect-[4/5] object-cover grayscale brightness-75 border border-outline-variant/30" data-alt="A professional, high-end industrial photograph of a skilled technician in a clean, modern workshop environment. The lighting is focused and dramatic, highlighting the metallic textures of industrial piping and welding equipment. The scene conveys a sense of rigorous Swiss engineering and meticulous attention to detail, using a palette of deep blues and polished steel. The overall atmosphere is one of corporate excellence and industrial mastery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAj8v5m-DE1Q9PKMyC7EniFPlWouZkAzFV5l_P9oHCL2Z-wsQrimaQaYesudO76wNW94cOQUUBCkw05nqCzFCfO2U_bfvk3c6I_s-85-HQtr5joaw8QfRo894FAIo6keGs18z_5y7R0et6PgEZFfmkBH8PhlRnkHPA_VMBy4NW8a2Tl6MzZNWpUQyrAGxLGPMFNOn75UH8_mDji8B6gM8L6d35aGnHr5QNfThT9qrf89ObocwcPZmtvDARpgLi-O_ON-xJlEDfeDE"/>
+<div class="mt-4 flex justify-between font-label-caps text-label-caps text-outline">
+<span>IMAGE_REF: SITE-OPERATIONS</span>
+<span>© LMB 2024</span>
+</div>
+</div>
+<div class="md:col-span-7 flex flex-col gap-6">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Tradition trifft auf industrielle Exzellenz</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    Die Firma LMB Haustechnik GmbH ist ein KMU-Betrieb mit Firmensitz im Kanton Zug. Sie wurde am 16. Januar 2018 von Lindim Tusi gegründet und ist seither in der ganzen Schweiz im Bereich Anlage- und Industrierohrleitungsbau tätig.
+                </p>
+<div class="h-px w-full bg-outline-variant/20 my-4"></div>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<span class="font-label-caps text-label-caps text-primary block mb-2">GRÜNDUNG</span>
+<span class="font-headline-md text-headline-md text-on-surface">2018</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-primary block mb-2">REGION</span>
+<span class="font-headline-md text-headline-md text-on-surface">CH-WEIT</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-outline">
+                    Unsere Kernkompetenz liegt in der präzisen Planung und Umsetzung komplexer Rohrleitungssysteme für Industrie und Gewerbe. Wir vereinen technisches Know-how mit Schweizer Wertarbeit.
+                </p>
+</div>
+</section>
+<!-- Values Section -->
+<section class="bg-surface-container py-section-padding border-y border-outline-variant/30 relative overflow-hidden">
+<div class="absolute inset-0 grid-pattern opacity-10"></div>
+<div class="max-w-container-max mx-auto px-grid-gutter relative z-10">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-primary border border-primary px-3 py-1 mb-4 inline-block">UNSERE WERTE</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Engineering mit Prinzipien</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1: Qualität -->
+<div class="border border-outline-variant/30 bg-surface p-8 relative flex flex-col gap-4 group hover:border-primary transition-all duration-300">
+<div class="absolute top-0 right-0 p-2 font-label-caps text-[10px] text-outline-variant">V-01</div>
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="verified">verified</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Qualität</h3>
+<p class="text-on-surface-variant">Wir setzen auf höchste Materialstandards und präzise Verarbeitung, um langlebige Anlagenlösungen zu garantieren.</p>
+<div class="mt-4 flex gap-1">
+<div class="h-1 w-full bg-primary/20">
+<div class="h-1 w-full bg-primary origin-left scale-x-100"></div>
+</div>
+</div>
+</div>
+<!-- Card 2: Zuverlässigkeit -->
+<div class="border border-outline-variant/30 bg-surface p-8 relative flex flex-col gap-4 group hover:border-primary transition-all duration-300">
+<div class="absolute top-0 right-0 p-2 font-label-caps text-[10px] text-outline-variant">V-02</div>
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="precision_manufacturing">precision_manufacturing</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Zuverlässigkeit</h3>
+<p class="text-on-surface-variant">Termintreue und verbindliche Kommunikation sind das Fundament unserer langfristigen Kundenbeziehungen.</p>
+<div class="mt-4 flex gap-1">
+<div class="h-1 w-full bg-primary/20">
+<div class="h-1 w-full bg-primary origin-left scale-x-100"></div>
+</div>
+</div>
+</div>
+<!-- Card 3: Erfahrung -->
+<div class="border border-outline-variant/30 bg-surface p-8 relative flex flex-col gap-4 group hover:border-primary transition-all duration-300">
+<div class="absolute top-0 right-0 p-2 font-label-caps text-[10px] text-outline-variant">V-03</div>
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="history_edu">history_edu</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Erfahrung</h3>
+<p class="text-on-surface-variant">Seit 2018 lösen wir komplexe Herausforderungen im Rohrleitungsbau mit technischer Expertise und Fachwissen.</p>
+<div class="mt-4 flex gap-1">
+<div class="h-1 w-full bg-primary/20">
+<div class="h-1 w-full bg-primary origin-left scale-x-100"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Quote Section -->
+<section class="py-section-padding px-grid-gutter max-w-container-max mx-auto">
+<div class="border-l-4 border-primary pl-8 py-4">
+<span class="font-label-caps text-label-caps text-primary mb-4 block">STATEMENT DES GRÜNDERS</span>
+<blockquote class="font-headline-lg text-headline-lg italic text-on-surface max-w-4xl leading-tight">
+                    "Unser Anspruch ist es, nicht nur Leitungen zu verlegen, sondern Infrastrukturen zu schaffen, die die Basis für industrielle Höchstleistungen bilden."
+                </blockquote>
+<cite class="mt-6 block font-label-caps text-label-caps text-outline">— Lindim Tusi, Geschäftsführer &amp; Gründer</cite>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding px-grid-gutter bg-surface-container-lowest border-t border-outline-variant/30">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-start gap-grid-gutter">
+<div class="flex flex-col gap-6">
+<div class="font-headline-md text-headline-md font-black text-on-surface">LMB Haustechnik</div>
+<p class="font-body-md text-body-md text-outline max-w-xs">Engineering Excellence im Anlage- und Industrierohrleitungsbau. Ihr Partner für komplexe Systeme.</p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary mb-2">KONTAKT</span>
+<div class="flex items-center gap-3 text-on-surface-variant hover:text-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-[20px]" data-icon="location_on">location_on</span>
+<span class="font-body-md">Bösch 35, 6331 Hünenberg</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant hover:text-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-[20px]" data-icon="call">call</span>
+<span class="font-body-md">+41 41 781 09 72</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant hover:text-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-[20px]" data-icon="mail">mail</span>
+<span class="font-body-md">info@lmbgmbh.ch</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label-caps text-label-caps text-primary mb-2">RECHTLICHES</span>
+<a class="text-outline font-label-caps text-label-caps hover:text-primary transition-colors" href="#">Impressum</a>
+<a class="text-outline font-label-caps text-label-caps hover:text-primary transition-colors" href="#">Datenschutz</a>
+<a class="text-outline font-label-caps text-label-caps hover:text-primary transition-colors" href="#">AGB</a>
+</div>
+</div>
+<div class="max-w-container-max mx-auto mt-20 pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between gap-4">
+<div class="text-outline font-label-caps text-[10px]">© 2024 LMB HAUSTECHNIK GMBH. ALL RIGHTS RESERVED.</div>
+<div class="text-outline font-label-caps text-[10px]">SWISS ENGINEERING PRECISION [V.2.0.4]</div>
+</div>
+</footer>
+</body></html>

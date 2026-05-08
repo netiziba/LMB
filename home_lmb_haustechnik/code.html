@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="de"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LMB Haustechnik | Engineering Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Metropolis:wght@700;800;900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#8d90a0",
+                        "tertiary": "#81dc5a",
+                        "surface-container-low": "#0f1c2c",
+                        "inverse-on-surface": "#243141",
+                        "surface-tint": "#b4c5ff",
+                        "on-primary": "#002a78",
+                        "surface-bright": "#2d3a4a",
+                        "surface-container-highest": "#283646",
+                        "on-surface-variant": "#c3c6d7",
+                        "outline-variant": "#434655",
+                        "secondary-fixed": "#bfe8ff",
+                        "surface-container": "#132030",
+                        "inverse-primary": "#0053db",
+                        "tertiary-fixed": "#9cf973",
+                        "tertiary-container": "#2b7e00",
+                        "secondary-container": "#094f67",
+                        "on-tertiary-fixed": "#062100",
+                        "background": "#061423",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-secondary": "#003547",
+                        "on-primary-container": "#eeefff",
+                        "error": "#ffb4ab",
+                        "primary": "#b4c5ff",
+                        "surface": "#061423",
+                        "on-surface": "#d6e4f9",
+                        "primary-container": "#2563eb",
+                        "on-error": "#690005",
+                        "error-container": "#93000a",
+                        "secondary": "#96ceeb",
+                        "surface-container-high": "#1e2b3b",
+                        "on-primary-fixed": "#00174b",
+                        "primary-fixed": "#dbe1ff",
+                        "on-secondary-fixed": "#001f2b",
+                        "on-tertiary-container": "#ceffb2",
+                        "secondary-fixed-dim": "#96ceeb",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "on-tertiary-fixed-variant": "#195200",
+                        "surface-variant": "#283646",
+                        "surface-dim": "#061423",
+                        "on-tertiary": "#0f3900",
+                        "on-secondary-fixed-variant": "#044d65",
+                        "tertiary-fixed-dim": "#81dc5a",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#d6e4f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "grid-gutter": "24px",
+                        "section-padding": "80px",
+                        "blueprint-increment": "40px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["JetBrains Mono"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Metropolis"],
+                        "headline-xl": ["Metropolis"],
+                        "headline-md": ["Metropolis"],
+                        "body-md": ["Inter"],
+                        "stats-lg": ["Metropolis"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "stats-lg": ["40px", {"lineHeight": "1.0", "fontWeight": "900"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .blueprint-grid {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .technical-line {
+            position: relative;
+        }
+        .technical-line::after {
+            content: "[REF-47.3769° N]";
+            position: absolute;
+            right: 0;
+            top: -14px;
+            font-family: 'JetBrains Mono';
+            font-size: 10px;
+            color: rgba(141, 144, 160, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-grid-gutter h-20 border-b border-outline-variant/30 bg-background/95 backdrop-blur-md">
+<div class="font-headline-md text-headline-md font-bold tracking-tight text-primary">
+            LMB Haustechnik
+        </div>
+<nav class="hidden md:flex gap-8 items-center h-full">
+<a class="text-primary border-b-2 border-primary pb-1 font-label-caps text-label-caps hover:text-tertiary transition-all duration-300" href="#">Home</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-tertiary transition-all duration-300" href="#">Unternehmen</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-tertiary transition-all duration-300" href="#">Leistungen</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-tertiary transition-all duration-300" href="#">Referenzen</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps hover:text-tertiary transition-all duration-300" href="#">Kontakt</a>
+</nav>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-tertiary transition-colors" data-icon="phone">phone</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-tertiary transition-colors" data-icon="mail">mail</span>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center overflow-hidden border-b border-outline-variant/20">
+<div class="absolute inset-0 blueprint-grid opacity-20"></div>
+<div class="container mx-auto px-grid-gutter relative z-10 grid grid-cols-1 md:grid-cols-12 gap-grid-gutter">
+<div class="md:col-span-8 flex flex-col justify-center">
+<div class="mb-4 inline-flex items-center gap-2">
+<span class="w-8 h-[1px] bg-primary"></span>
+<span class="font-label-caps text-label-caps text-primary uppercase tracking-widest">Engineering Excellence Schweiz</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-6 leading-[1.1]">
+                        Ihr Partner für Haustechnik in der Schweiz
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-10">
+                        Präzision in Planung und Ausführung. LMB Haustechnik steht für industrielle HVAC-Lösungen und Rohrleitungsbau nach höchsten schweizerischen Qualitätsstandards.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary-container text-on-primary-container px-8 py-4 font-label-caps text-label-caps hover:brightness-110 transition-all border border-primary-container rounded-none uppercase">
+                            Unsere Leistungen
+                        </button>
+<button class="border border-on-surface text-on-surface px-8 py-4 font-label-caps text-label-caps hover:bg-on-surface/10 transition-all rounded-none uppercase">
+                            Kontakt aufnehmen
+                        </button>
+</div>
+</div>
+<div class="hidden md:flex md:col-span-4 items-center justify-end">
+<div class="relative w-full aspect-square border border-outline-variant/30 flex items-center justify-center">
+<div class="absolute -top-2 -left-2 w-4 h-4 border-t-2 border-l-2 border-primary"></div>
+<div class="absolute -top-2 -right-2 w-4 h-4 border-t-2 border-r-2 border-primary"></div>
+<div class="absolute -bottom-2 -left-2 w-4 h-4 border-b-2 border-l-2 border-primary"></div>
+<div class="absolute -bottom-2 -right-2 w-4 h-4 border-b-2 border-r-2 border-primary"></div>
+<div class="p-12 border border-outline-variant/10 bg-surface-container/30">
+<span class="material-symbols-outlined text-[120px] text-primary/40 font-thin" data-icon="architecture">architecture</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Bar -->
+<section class="bg-surface-container-low border-b border-outline-variant/30 relative overflow-hidden">
+<div class="container mx-auto px-grid-gutter py-12">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-grid-gutter">
+<div class="flex flex-col items-center text-center">
+<span class="font-stats-lg text-stats-lg text-primary mb-2">2018</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Gegründet</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="font-stats-lg text-stats-lg text-primary mb-2">6</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Grossprojekte</span>
+</div>
+<div class="flex flex-col items-center text-center border-l border-outline-variant/20">
+<span class="font-stats-lg text-stats-lg text-primary mb-2">CH</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Schweizweit tätig</span>
+</div>
+<div class="flex flex-col items-center text-center border-l border-outline-variant/20">
+<span class="font-stats-lg text-stats-lg text-primary mb-2">100%</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Qualität</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Preview -->
+<section class="py-section-padding bg-background relative">
+<div class="container mx-auto px-grid-gutter">
+<div class="mb-16 technical-line border-b border-outline-variant/30 pb-4">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Systemlösungen</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Heizung -->
+<div class="group border border-outline-variant/20 p-8 hover:border-primary transition-all duration-300 relative bg-surface-container/10">
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="heat_pump">heat_pump</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Heizung</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Effiziente Wärmeerzeugung und Verteilung für Industrie und Gewerbe.</p>
+<div class="font-label-caps text-label-caps text-primary group-hover:pl-2 transition-all flex items-center gap-2">
+                            [01] DETAILS <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Sanitär -->
+<div class="group border border-outline-variant/20 p-8 hover:border-primary transition-all duration-300 relative bg-surface-container/10">
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="water_drop">water_drop</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Sanitär</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Hochwertige Rohrleitungssysteme und hygienische Wasserinstallationen.</p>
+<div class="font-label-caps text-label-caps text-primary group-hover:pl-2 transition-all flex items-center gap-2">
+                            [02] DETAILS <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Kälteanlagen -->
+<div class="group border border-outline-variant/20 p-8 hover:border-primary transition-all duration-300 relative bg-surface-container/10">
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="ac_unit">ac_unit</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Kälteanlagen</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Präzisionskühlung für technische Prozesse und Infrastrukturen.</p>
+<div class="font-label-caps text-label-caps text-primary group-hover:pl-2 transition-all flex items-center gap-2">
+                            [03] DETAILS <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Fernwärme -->
+<div class="group border border-outline-variant/20 p-8 hover:border-primary transition-all duration-300 relative bg-surface-container/10">
+<div class="mb-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="factory">factory</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Fernwärme</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Anschluss und Ausbau von thermischen Verbundnetzen.</p>
+<div class="font-label-caps text-label-caps text-primary group-hover:pl-2 transition-all flex items-center gap-2">
+                            [04] DETAILS <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Projects -->
+<section class="py-section-padding bg-surface-container-lowest border-y border-outline-variant/30">
+<div class="container mx-auto px-grid-gutter">
+<div class="flex justify-between items-end mb-16">
+<div>
+<div class="font-label-caps text-label-caps text-primary mb-2">WERKVERZEICHNIS</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Referenzprojekte</h2>
+</div>
+<button class="font-label-caps text-label-caps border border-outline py-2 px-6 hover:bg-primary hover:text-on-primary transition-all">ALLE PROJEKTE</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<div class="flex flex-col">
+<div class="aspect-[4/5] overflow-hidden grayscale hover:grayscale-0 transition-all duration-500 border border-outline-variant/20 mb-6 group">
+<img alt="Industrial HVAC Installation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A highly detailed industrial HVAC system with complex stainless steel piping and large blue compressors in a modern, pristine Swiss technical facility. The lighting is crisp and cool, highlighting the metallic textures and engineering precision. The scene is professional, organized, and reflects high-end industrial haustechnik standards with a dark, moody background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZOSnRYfpyavX2pn6eUgcHr6hs1mPOF4dUA1yxnPC941lhgFIE7UoCOJRUwLqgY1q-69Y9xDIiH_sTo1leeyCzOsRhTgHQxRUiVKFK2RztaVH8_NI4cDAhM1Nc8NEMs-gh2lyQkK4jGmHA1IcrtIKbkGp529jezeu11f0f4_l2Sh1BtGIx5k2DPThitlolBqnRhMtYQKTiSuaGhni5LuuUiScldB-M-Py09AcdtkiBR6n_YmKdCyc5GZ4yhQFlkeCIDDt93Ek5Nq8"/>
+</div>
+<span class="font-label-caps text-label-caps text-primary mb-2">ZÜRICH [PRO-01]</span>
+<h4 class="font-headline-md text-headline-md text-on-surface">Bürokomplex Prime Tower</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Installation der Kälteverteilung.</p>
+</div>
+<!-- Project 2 -->
+<div class="flex flex-col">
+<div class="aspect-[4/5] overflow-hidden grayscale hover:grayscale-0 transition-all duration-500 border border-outline-variant/20 mb-6 group">
+<img alt="Piping Infrastructure" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of a sophisticated industrial piping network inside a technical building, featuring insulated copper and steel pipes with professional labeling and pressure gauges. The aesthetic is Swiss corporate minimalism with high contrast, sharp focus, and blueprint-like clarity. The environment is dark and professional, punctuated by primary blue accents on the machinery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBflDdIJwrGEeJuwdlsCEmFZVBW0ZPn-bHC6h5J7nWW9lIiJxozc6A8I7GSgtznoEugGen6q9aj6r3xB1NhGENBIg0yYYwL5fOOS_qRn6imEdev9pTNqjR6db4upZe4NUNtvBAGLufvcbTZe35V4uuFUK8_MWN0OJPDW-A6riwpqIum3ebe2ye0_zgnrlyJFMPV_KUn80zpBQZaiBcaX1CWsNs_CnwAUKB-RWkYLBgM6ExYFC5xOYNXbAzTmo58RI4mYkedTsAwyh8"/>
+</div>
+<span class="font-label-caps text-label-caps text-primary mb-2">LUZERN [PRO-02]</span>
+<h4 class="font-headline-md text-headline-md text-on-surface">Data Center Central</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Zentrale Wärme- und Kälteversorgung.</p>
+</div>
+<!-- Project 3 -->
+<div class="flex flex-col">
+<div class="aspect-[4/5] overflow-hidden grayscale hover:grayscale-0 transition-all duration-500 border border-outline-variant/20 mb-6 group">
+<img alt="Heating System Commissioning" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Wide shot of a massive industrial boiler room with clean white walls and perfectly aligned yellow gas pipes and blue water systems. The floor is polished concrete reflecting the bright, professional overhead lights. This image captures the scale and technical complexity of large-scale heating systems in a high-tech Swiss industrial context with a focus on engineering excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_HdE0e8n72qenmgvHUC8t_9RrvZPAyHI5uVRCSguXucQbchSvK6kwO5Q7C-bvDtqxYbWTjto8ZaIkK_kgMYJCkcNT3DduDTtju8sdrLbLJSxGCGczu1Sv20gVRwxOIHV79zaVG7FbGpwgRRF9PlZp9_rRTQYbU_NgfHDOGoM-J4c_NbsUfOf3ZrSKhZkHrIc-Ps8zjYqygKn8uv0cC2lkeJNY8Ry40aDw58e4r0-vr7bItvdm8h6QSj7X--61_zhtw5SmulbYEzo"/>
+</div>
+<span class="font-label-caps text-label-caps text-primary mb-2">BASEL [PRO-03]</span>
+<h4 class="font-headline-md text-headline-md text-on-surface">Pharma-Produktion Alpha</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Dampfsysteme und Fernwärmeanschluss.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<section class="py-section-padding bg-primary-container relative overflow-hidden">
+<div class="absolute inset-0 blueprint-grid opacity-10"></div>
+<div class="container mx-auto px-grid-gutter text-center relative z-10">
+<h2 class="font-headline-xl text-headline-xl text-on-primary-container mb-8">Bereit für Ihr Projekt?</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container/80 max-w-2xl mx-auto mb-10">
+                    Suchen Sie einen zuverlässigen Partner für Haustechnik und Rohrleitungsbau? Lassen Sie uns gemeinsam Ihre Vision realisieren.
+                </p>
+<button class="bg-on-primary-container text-primary-container px-12 py-5 font-label-caps text-label-caps font-bold hover:bg-on-primary-container/90 transition-all rounded-none uppercase">
+                    JETZT KONTAKTIEREN
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-padding px-grid-gutter flex flex-col md:flex-row justify-between items-start gap-grid-gutter max-w-container-max mx-auto border-t border-outline-variant/30 bg-surface-container-lowest">
+<div class="flex flex-col gap-6 md:w-1/3">
+<div class="font-headline-md text-headline-md font-black text-on-surface">LMB Haustechnik</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Engineering Excellence in Heizung, Sanitär, Kälte und Fernwärme. Wir schaffen Infrastrukturen für die Zukunft.</p>
+</div>
+<div class="grid grid-cols-1 gap-4 md:w-1/3">
+<div class="font-label-caps text-label-caps text-primary uppercase border-b border-outline-variant/20 pb-2 mb-2">Kontakt</div>
+<div class="font-body-md text-body-md text-on-surface-variant flex items-center gap-3">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                Bösch 35, 6331 Hünenberg
+            </div>
+<div class="font-body-md text-body-md text-on-surface-variant flex items-center gap-3">
+<span class="material-symbols-outlined text-sm" data-icon="call">call</span>
+                +41 41 781 09 72
+            </div>
+<div class="font-body-md text-body-md text-on-surface-variant flex items-center gap-3">
+<span class="material-symbols-outlined text-sm" data-icon="alternate_email">alternate_email</span>
+                info@lmbgmbh.ch
+            </div>
+</div>
+<div class="flex flex-col gap-4 md:w-1/4">
+<div class="font-label-caps text-label-caps text-primary uppercase border-b border-outline-variant/20 pb-2 mb-2">Rechtliches</div>
+<a class="font-label-caps text-label-caps text-outline hover:text-primary transition-colors duration-200" href="#">Impressum</a>
+<a class="font-label-caps text-label-caps text-outline hover:text-primary transition-colors duration-200" href="#">Datenschutz</a>
+<div class="mt-4 font-label-caps text-[10px] text-outline/50 uppercase">
+                © 2024 LMB Haustechnik GmbH. Engineering Excellence.
+            </div>
+</div>
+</footer>
+</body></html>
